@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VICE PD | Bringing the badge to Vice City</title>
+<meta name="description" content="VICE PD is an unofficial police mod for GTA VI, currently in development.">
+<meta property="og:title" content="VICE PD">
+<meta property="og:description" content="Bringing the badge to Vice City. An unofficial police mod for GTA VI, in development.">
+<meta property="og:image" content="assets/social.png">
+<meta name="theme-color" content="#181234">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lightbar" aria-hidden="true"><i></i><i></i></div>
+
+<header class="top wrap">
+  <nav aria-label="Main">
+    <a href="#duty">On duty</a>
+    <a href="#download" id="download-link" hidden>Download</a>
+    <a href="#status">Status</a>
+    <a href="#faq">Questions</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1><img src="assets/logo.png" width="888" height="272" alt="VICE PD"></h1>
+    <p class="lead">Bringing the badge to Vice City.</p>
+    <p class="note" id="hero-note">A police mod for GTA VI, in development. There is nothing to download yet.</p>
+    <div class="actions">
+      <a class="btn" href="#download" id="hero-download" hidden>Download VICE PD</a>
+      <a class="btn" href="#duty" id="hero-planned">See what's planned</a>
+      <a class="btn ghost" data-link="discord" hidden>Join our Discord</a>
+      <a class="btn ghost" data-link="github" hidden>Follow on GitHub</a>
+    </div>
+  </section>
+
+  <section id="duty" class="duty">
+    <div class="wrap">
+      <h2>Take the call</h2>
+      <p class="intro">Eight calls across Leonida. Pick one, hear it from dispatch, then choose how you'd handle it. These are planned scenarios and may change.</p>
+      <div class="board">
+        <div class="calls" role="group" aria-label="Calls by location">
+          <button type="button" aria-pressed="true" data-call="stop"><strong>Ocean Beach</strong><span>Traffic stop</span></button>
+          <button type="button" aria-pressed="false" data-call="chase"><strong>Downtown Vice City</strong><span>Vehicle pursuit</span></button>
+          <button type="button" aria-pressed="false" data-call="robbery"><strong>Little Cuba</strong><span>Store robbery</span></button>
+          <button type="button" aria-pressed="false" data-call="marine"><strong>Leonida Keys</strong><span>Getaway boat</span></button>
+          <button type="button" aria-pressed="false" data-call="airboat"><strong>Grassrivers</strong><span>Missing airboat</span></button>
+          <button type="button" aria-pressed="false" data-call="racing"><strong>Port Gellhorn</strong><span>Street racing</span></button>
+          <button type="button" aria-pressed="false" data-call="refinery"><strong>Ambrosia</strong><span>Trespasser</span></button>
+          <button type="button" aria-pressed="false" data-call="hiker"><strong>Mount Kalaga</strong><span>Lost hiker</span></button>
+        </div>
+        <div class="radio">
+          <p class="meta"><span id="type"></span><span id="priority" class="priority"></span></p>
+          <h3 id="place"></h3>
+          <p class="says" id="says"></p>
+          <p id="ask">How do you handle it?</p>
+          <div class="choices" id="choices" role="group" aria-labelledby="ask"></div>
+          <p class="result" id="result" aria-live="polite"></p>
+        </div>
+      </div>
+      <noscript><p>Turn on JavaScript to use the dispatch board.</p></noscript>
+    </div>
+  </section>
+
+  <section id="download" class="wrap download" hidden>
+    <h2>Download</h2>
+    <ul id="download-list"></ul>
+  </section>
+
+  <section id="status" class="wrap status">
+    <h2>Where we are</h2>
+    <ol>
+      <li class="now" id="stage-first"><h3>Planning and design</h3><p>Deciding how patrols, calls and arrests should play.<span id="stage-current"> This is the current stage.</span></p></li>
+      <li><h3>Prototype</h3><p>Depends on GTA VI being available on PC with a way to mod it.</p></li>
+      <li><h3>Testing</h3><p>A small group tries early builds and reports problems.</p></li>
+      <li id="stage-release"><h3>Public release</h3><p id="release-text">No date yet. The download will be posted on this site.</p></li>
+    </ol>
+  </section>
+
+  <section id="faq" class="wrap faq">
+    <h2>Questions</h2>
+    <details><summary>Can I download it now?</summary><p id="faq-download">No. VICE PD has no public build. Don't trust any file elsewhere that claims to be one.</p></details>
+    <details><summary>Will it work on PS5 or Xbox?</summary><p>No. Mods like this need a PC version of the game. Rockstar has not announced one as of November 2026.</p></details>
+    <details><summary>Can I use it in GTA Online?</summary><p>No. VICE PD is intended for single-player only.</p></details>
+    <details><summary>Is this made by Rockstar Games?</summary><p>No. It is an independent fan project.</p></details>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>VICE PD is an unofficial fan project. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of their owners.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
